@@ -1,0 +1,36 @@
+{
+  "approved": [
+    {"name": "NPK 15-15-15",              "category": "fertilizer",   "reg_number": "FMARD/FERT/001",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "Standard compound fertilizer for cereals and vegetables"},
+    {"name": "Urea",                       "category": "fertilizer",   "reg_number": "FMARD/FERT/002",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "46% N — broadcast or top-dress"},
+    {"name": "SSP",                        "category": "fertilizer",   "reg_number": "FMARD/FERT/003",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "Single Superphosphate — 18% P₂O₅"},
+    {"name": "MOP",                        "category": "fertilizer",   "reg_number": "FMARD/FERT/004",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "Muriate of Potash — 60% K₂O"},
+    {"name": "CAN",                        "category": "fertilizer",   "reg_number": "FMARD/FERT/005",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "Calcium Ammonium Nitrate — 27% N"},
+    {"name": "DAP",                        "category": "fertilizer",   "reg_number": "FMARD/FERT/006",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "Di-Ammonium Phosphate — 18% N, 46% P₂O₅"},
+    {"name": "Ammonium Sulphate",          "category": "fertilizer",   "reg_number": "FMARD/FERT/007",       "regulatory_body": "FMARD",  "valid_until": "2030-01-01", "notes": "21% N — good for alkaline soils"},
+    {"name": "Imidacloprid 20 SL",         "category": "insecticide",  "reg_number": "NAFDAC/PR/01/2045",    "regulatory_body": "NAFDAC", "valid_until": "2026-12-31", "notes": "Systemic insecticide — vegetables and cereals"},
+    {"name": "Lambda-cyhalothrin 5 EC",    "category": "insecticide",  "reg_number": "NAFDAC/PR/02/2044",    "regulatory_body": "NAFDAC", "valid_until": "2027-06-30", "notes": "Contact/stomach insecticide for armyworm, stemborer"},
+    {"name": "Thiamethoxam 25 WG",         "category": "insecticide",  "reg_number": "NAFDAC/PR/03/2041",    "regulatory_body": "NAFDAC", "valid_until": "2027-03-31", "notes": "Systemic — whitefly, aphids"},
+    {"name": "Spinosad 480 SC",            "category": "insecticide",  "reg_number": "NAFDAC/PR/04/2039",    "regulatory_body": "NAFDAC", "valid_until": "2026-09-30", "notes": "Bio-derived — thrips, leaf miners"},
+    {"name": "Abamectin 1.8 EC",          "category": "insecticide",  "reg_number": "NAFDAC/PR/05/2040",    "regulatory_body": "NAFDAC", "valid_until": "2026-12-31", "notes": "For mites and leaf miners"},
+    {"name": "Mancozeb 80 WP",            "category": "fungicide",    "reg_number": "NAFDAC/PR/10/2033",    "regulatory_body": "NAFDAC", "valid_until": "2027-06-30", "notes": "Broad-spectrum protectant — foliar application only"},
+    {"name": "Metalaxyl + Mancozeb 72 WP","category": "fungicide",    "reg_number": "NAFDAC/PR/11/2035",    "regulatory_body": "NAFDAC", "valid_until": "2027-12-31", "notes": "Systemic + contact — late blight control"},
+    {"name": "Metalaxyl 35 SD",           "category": "fungicide",    "reg_number": "NAFDAC/PR/12/2036",    "regulatory_body": "NAFDAC", "valid_until": "2027-03-31", "notes": "Seed dressing — damping off, root rot"},
+    {"name": "Sulfur 80 WP",              "category": "fungicide",    "reg_number": "NAFDAC/PR/13/2030",    "regulatory_body": "NAFDAC", "valid_until": "2028-01-01", "notes": "Approved for powdery mildew control"},
+    {"name": "Propiconazole 25 EC",       "category": "fungicide",    "reg_number": "NAFDAC/PR/14/2037",    "regulatory_body": "NAFDAC", "valid_until": "2027-09-30", "notes": "Systemic — rust and leaf spot"},
+    {"name": "Copper Oxychloride 50 WP",  "category": "bactericide",  "reg_number": "NAFDAC/PR/20/2032",    "regulatory_body": "NAFDAC", "valid_until": "2028-06-30", "notes": "Bactericide and fungicide — bacterial wilt, blight"}
+  ],
+  "restricted": [
+    {"name": "Chlorpyrifos 48 EC",        "category": "insecticide",  "reg_number": "NAFDAC/PR/RESTRICT/007", "reason": "Restricted to licensed commercial operators only — pre-harvest interval 14 days", "notes": "Do not use on leafy vegetables"},
+    {"name": "Dimethoate 40 EC",          "category": "insecticide",  "reg_number": "NAFDAC/PR/RESTRICT/008", "reason": "Restricted — systemic organophosphate, handle with extreme caution"},
+    {"name": "Paraquat 20 SL",            "category": "herbicide",    "reg_number": "NAFDAC/PR/RESTRICT/009", "reason": "Restricted — licensed operators only, no antidote exists"}
+  ],
+  "banned": [
+    {"name": "DDT",                       "category": "insecticide",  "reason": "Banned — persistent organic pollutant, Stockholm Convention 2001"},
+    {"name": "Endosulfan",                "category": "insecticide",  "reason": "Banned — Stockholm Convention 2011, severe endocrine disruptor"},
+    {"name": "Aldrin",                    "category": "insecticide",  "reason": "Banned — highly persistent, bioaccumulative"},
+    {"name": "Dieldrin",                  "category": "insecticide",  "reason": "Banned — Stockholm Convention persistent organic pollutant"},
+    {"name": "Methyl Parathion",          "category": "insecticide",  "reason": "Banned — WHO Class Ia, extremely hazardous"},
+    {"name": "Monocrotophos",             "category": "insecticide",  "reason": "Banned — high bird toxicity, FAO/UNEP joint assessment"},
+    {"name": "Carbofuran",                "category": "insecticide",  "reason": "Banned — extremely toxic to birds and mammals"}
+  ]
+}

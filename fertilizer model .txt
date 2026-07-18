@@ -1,0 +1,23 @@
+C:\laragon\www\juwon-agri-ai-system
+λ docker-compose exec backend python training/train_fertilizer.py
+Loading dataset from data/fertilizer_dataset.csv
+Dataset: 10000 rows, 7 fertilizer classes
+
+Test accuracy : 0.8690
+               precision    recall  f1-score   support
+
+      Compost       0.99      0.77      0.87       199
+          DAP       1.00      0.92      0.96       584
+          MOP       1.00      0.83      0.91       282
+          NPK       0.33      0.97      0.49       128
+          SSP       0.20      0.03      0.05        37
+         Urea       1.00      0.93      0.96       620
+Zinc Sulphate       0.97      0.74      0.84       150
+
+     accuracy                           0.87      2000
+    macro avg       0.78      0.74      0.72      2000
+ weighted avg       0.94      0.87      0.89      2000
+
+5-fold CV     : 0.8831 ± 0.0066
+
+Models saved to models_store/

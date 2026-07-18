@@ -1,0 +1,91 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: agri_backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file: .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_started
+    volumes:
+      - ./backend/models_store:/app/models_store
+      - ./backend/regulatory_db:/app/regulatory_db
+    networks:
+      - agri_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: http://backend:8000
+
+    container_name: agri_frontend
+    restart: unless-stopped
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      NEXT_PUBLIC_API_URL: http://backend:8000
+
+    depends_on:
+      - backend
+
+    networks:
+      - agri_net
+      
+  postgres:
+    image: postgres:16-alpine
+    container_name: agri_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: agri
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: agri_db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agri"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - agri_net
+
+  mongo:
+    image: mongo:7
+    container_name: agri_mongo
+    restart: unless-stopped
+    volumes:
+      - mongodata:/data/db
+    networks:
+      - agri_net
+
+  nginx:
+    image: nginx:alpine
+    container_name: agri_nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - backend
+      - frontend
+    networks:
+      - agri_net
+
+volumes:
+  pgdata:
+  mongodata:
+
+networks:
+  agri_net:
+    driver: bridge
